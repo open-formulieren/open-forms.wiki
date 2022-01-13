@@ -8,4 +8,4 @@ Formio.js has _a lot_ of features, and implementing all of these in React compon
 
 _If_ you really want to explore this, it is probably technically possible and the [custom components](https://formio.github.io/formio.js/app/examples/customcomponent.html) example is probably the best step. Note that if you defer the rendering to React, you would still have to come up with a way to emit all the relevant Formio.js events back to the parent component(s).
 
-From this short analysis, it seems that this is a large amount of work with limited benefits.
+Another approach is to stick to Formio.js templates, but use custom web components instead. This would probably be the most viable approach.
